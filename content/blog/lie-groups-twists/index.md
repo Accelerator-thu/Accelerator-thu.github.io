@@ -3,7 +3,7 @@ title: "Reinventing the Twist"
 subtitle: "How you could have discovered the matrix exponential, Lie algebras, screw axes, and Chasles' theorem yourself"
 summary: "Starting from one question about moving a book, we reinvent the matrix exponential, the Lie bracket, Rodrigues' formula, twists, Plücker coordinates and dual numbers, and arrive at Chasles' theorem: every rigid motion is a screw."
 date: 2026-10-27
-draft: false
+draft: true
 
 authors:
   - me
