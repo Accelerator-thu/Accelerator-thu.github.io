@@ -46,6 +46,24 @@ hugoblox:
     doi: 10.1038/s41586-026-11370-1
 
 links:
+  - type: custom
+    label: Paper
+    icon: hero/document-text
+    url: "https://www.nature.com/articles/s41586-026-11370-1"
+  - type: code
+    url: "https://github.com/songlab-cal/peint"
+  - type: custom
+    label: Reproducibility Code
+    icon: hero/code-bracket
+    url: "https://github.com/songlab-cal/peint-paper"
+  - type: custom
+    label: Data & Models
+    icon: hero/circle-stack
+    url: "https://doi.org/10.5281/zenodo.23315010"
+  - type: custom
+    label: Press
+    icon: hero/newspaper
+    url: "https://innovativegenomics.org/news/ai-model-peint-protein-evolution/"
   - type: preprint
     url: "https://www.biorxiv.org/content/10.64898/2026.02.19.706898v1"
 
