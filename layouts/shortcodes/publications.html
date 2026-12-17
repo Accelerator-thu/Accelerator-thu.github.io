@@ -34,11 +34,12 @@
         {{- $limit := len $authors -}}
         {{- if gt (len $authors) 10 -}}
           {{- $limit = 6 -}}
-          {{- range $i, $a := $authors }}{{ if and (or (eq $a $me) (eq $a "me")) (ge $i $limit) }}{{ $limit = add $i 1 }}{{ end }}{{ end -}}
+          {{- range $i, $a := $authors }}{{ $c := strings.TrimRight "*†‡" $a }}{{ if and (or (eq $c $me) (eq $c "me")) (ge $i $limit) }}{{ $limit = add $i 1 }}{{ end }}{{ end -}}
         {{- end -}}
         {{- range $i, $a := first $limit $authors -}}
           {{- if $i }}, {{ end -}}
-          {{- if or (eq $a $me) (eq $a "me") -}}<span class="pub-me">{{ $me }}</span>{{- else -}}{{ $a }}{{- end -}}
+          {{- $c := strings.TrimRight "*†‡" $a -}}
+          {{- if or (eq $c $me) (eq $c "me") -}}<span class="pub-me">{{ $me }}{{ strings.TrimPrefix $c $a }}</span>{{- else -}}{{ $a }}{{- end -}}
           {{- with index ($item.Params.author_notes | default slice) $i }}<sup class="pub-note" title="{{ . }}">*</sup>{{ end -}}
         {{- end -}}
         {{- if lt $limit (len $authors) }}, <span title="{{ delimit $authors ", " }}">et al.</span>{{ end -}}
