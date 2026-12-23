@@ -1,18 +1,18 @@
 ---
-title: 'REPORTER Benchmarks Genomic Representations Against Regulatory Activity Experiments'
+title: 'REPORTER Benchmarks Genomic Representations against Regulatory Activity Experiments'
 
 # Authors
 authors:
-  - Carlos Albors
-  - Yufan Cao†
-  - Jianan Canal Li†
-  - Fanding Zhou†
-  - Stephen Zhewen Lu
+  - Carlos Albors*
+  - Yufan Cao
+  - Jianan Canal Li
+  - Fanding Zhou
+  - Stephen X. Lu
   - Michael Moubarak
   - Kohei Sanno
   - Chengzhong Ye
   - Kevin Zhu
-  - Yun S. Song
+  - Yun S. Song*
 
 date: '2027-04-01T00:00:00Z'
 
