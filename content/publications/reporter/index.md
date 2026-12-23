@@ -7,7 +7,7 @@ authors:
   - Yufan Cao
   - Jianan Canal Li
   - Fanding Zhou
-  - Stephen X. Lu
+  - Stephen Z. Lu
   - Michael Moubarak
   - Kohei Sanno
   - Chengzhong Ye
