@@ -11,6 +11,8 @@ authors:
   - Lillian Weng
   - David F. Savage
   - Yun S. Song
+# Shown under the author list in the publications list.
+author_footnote: '* Equal contribution'
 
 date: '2026-12-02T00:00:00Z'
 

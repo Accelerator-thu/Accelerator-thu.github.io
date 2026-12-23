@@ -13,6 +13,8 @@ authors:
   - Chengzhong Ye
   - Kevin Zhu
   - Yun S. Song*
+# Shown under the author list in the publications list.
+author_footnote: '* Corresponding authors'
 
 date: '2027-04-01T00:00:00Z'
 

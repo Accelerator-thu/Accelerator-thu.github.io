@@ -44,7 +44,8 @@
         {{- end -}}
         {{- if lt $limit (len $authors) }}, <span title="{{ delimit $authors ", " }}">et al.</span>{{ end -}}
       </div>
-      {{- with $item.Params.author_notes }}{{ with index . 0 }}<div class="pub-footnote">* {{ . }}</div>{{ end }}{{ end }}
+      {{- with $item.Params.author_footnote }}<div class="pub-footnote">{{ . }}</div>
+      {{- else }}{{ with $item.Params.author_notes }}{{ with index . 0 }}<div class="pub-footnote">* {{ . }}</div>{{ end }}{{ end }}{{ end }}
       <div class="pub-meta">
         <span class="pub-venue">{{ if $venue }}{{ $venue | markdownify | plainify | replaceRE `^In\s+` "" }}{{ else if eq $type "article" }}Preprint{{ else }}Manuscript{{ end }}</span>
         <span class="pub-year">{{ $year }}</span>
